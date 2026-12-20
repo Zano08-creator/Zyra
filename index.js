@@ -455,7 +455,7 @@ const MAX_HISTORY = 20; // quanti messaggi ricorda per ogni utente
 
 // ➜ INCOLLA QUI L'INVITO AL TUO SERVER (es. 'https://discord.gg/xxxxxxx').
 // Se lo lasci vuoto, Zyra risponde da dove viene ma non manda nessun invito.
-const SERVER_INVITE_LINK = process.env.SERVER_INVITE_LINK || 'https://discord.gg/osteria104';
+const SERVER_INVITE_LINK = process.env.SERVER_INVITE_LINK || 'https://discord.gg/uxHvuYKVSw';
 const SERVER_NAME = 'Osteria 104';
 const FOUNDER_NAME = 'Zano';
 // L'account Discord di Zano: Zyra lo riconosce dall'ID (non da quello che le persone scrivono)
