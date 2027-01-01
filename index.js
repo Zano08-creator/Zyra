@@ -237,7 +237,13 @@ async function handleCommand(interaction) {
       )
     );
 
-    await interaction.channel.send({ embeds: [embed], components: [row], files });
+    await interaction.channel.send({
+  content: '@everyone',
+  embeds: [embed],
+  components: [row],
+  files,
+  allowedMentions: { parse: ['everyone'] },
+});
     return interaction.reply(ephemeral('✅ Pannello inviato!'));
   }
 
