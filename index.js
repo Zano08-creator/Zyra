@@ -50,9 +50,10 @@ const PANEL_GIF_FILE = 'zyra.gif';
 
 // Categorie di ticket (modificale come vuoi)
 const CATEGORIES = {
-  support: { label: 'Supporto', emoji: '🛠️', style: ButtonStyle.Primary },
-  report: { label: 'Segnalazione', emoji: '🚨', style: ButtonStyle.Danger },
+  support: { label: 'Supporto', emoji: '🛡️', style: ButtonStyle.Primary },
+  report: { label: 'Segnalazione', emoji: '📢', style: ButtonStyle.Danger },
   partnership: { label: 'Partnership', emoji: '🤝', style: ButtonStyle.Success },
+  admin: { label: 'Richiesto Team Amministrativo', emoji: '🔰', style: ButtonStyle.Secondary },
 };
 
 // ───────────────────────── WEB SERVER (per Render) ─────────────────────────
